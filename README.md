@@ -16,3 +16,4 @@ Official corporate web platform for **Lunexa Software (Pvt) Ltd** — a technology
 - **About Us (Since 2023):** Startup story, core pillars, and interactive config terminal.
 - **Specialized Services:** Mobile, Web, Game, POS, Custom Software, and Cloud/DevOps.
 - **Why Choose Us:** Engineering advantage and QA matrix.
+- **Development Process:** Animated 6-step vertical cyber timeline.
