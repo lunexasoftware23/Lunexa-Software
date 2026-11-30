@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgMobile" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="100%" stop-color="#121D38" />
+    </linearGradient>
+    <linearGradient id="flutterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#02569B" />
+      <stop offset="100%" stop-color="#0175C2" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgMobile)" rx="16" stroke="#1E2D4A" stroke-width="2"/>
+  
+  <!-- Left Side Phone Frame -->
+  <rect x="70" y="40" width="220" height="420" rx="30" fill="#090F20" stroke="#00C8FF" stroke-width="2.5"/>
+  <rect x="135" y="55" width="90" height="15" rx="7" fill="#050814"/>
+  <!-- Phone Screen -->
+  <rect x="85" y="80" width="190" height="360" rx="16" fill="#0D162B"/>
+  
+  <text x="100" y="110" fill="#00C8FF" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="bold">HandyTalk</text>
+  <text x="100" y="125" fill="#A5B1C8" font-family="'Inter', sans-serif" font-size="9">Accessibility Bridge</text>
+  
+  <!-- Phrase Builder Display -->
+  <rect x="95" y="140" width="170" height="45" rx="8" fill="#1769FF" opacity="0.15" stroke="#1769FF"/>
+  <text x="105" y="162" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="11" font-weight="600">"I need assistance"</text>
+  <circle cx="248" cy="162" r="10" fill="#00C8FF"/>
+  
+  <!-- Category Buttons Grid -->
+  <rect x="95" y="200" width="80" height="50" rx="8" fill="#101A30" stroke="#1E2D4A"/>
+  <text x="105" y="225" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="10" font-weight="bold">Medical</text>
+  <text x="105" y="240" fill="#00C8FF" font-family="'Inter', sans-serif" font-size="8">Emergency</text>
+
+  <rect x="185" y="200" width="80" height="50" rx="8" fill="#101A30" stroke="#1E2D4A"/>
+  <text x="195" y="225" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="10" font-weight="bold">Food &amp; Water</text>
+  <text x="195" y="240" fill="#00C8FF" font-family="'Inter', sans-serif" font-size="8">Daily Needs</text>
+
+  <rect x="95" y="260" width="80" height="50" rx="8" fill="#101A30" stroke="#1E2D4A"/>
+  <text x="105" y="285" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="10" font-weight="bold">Directions</text>
+  <text x="105" y="300" fill="#00C8FF" font-family="'Inter', sans-serif" font-size="8">Navigation</text>
+
+  <rect x="185" y="260" width="80" height="50" rx="8" fill="#101A30" stroke="#1E2D4A"/>
+  <text x="195" y="285" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="10" font-weight="bold">Family</text>
+  <text x="195" y="300" fill="#00C8FF" font-family="'Inter', sans-serif" font-size="8">Contacts</text>
+
+  <rect x="95" y="325" width="170" height="60" rx="8" fill="#101A30" stroke="#1E2D4A"/>
+  <text x="105" y="350" fill="#A5B1C8" font-family="'Inter', sans-serif" font-size="9">TEXT-TO-SPEECH OUTPUT</text>
+  <text x="105" y="370" fill="#10B981" font-family="'Inter', sans-serif" font-size="10" font-weight="bold">&bull; Voice Synthesizer Ready</text>
+
+  <!-- Right Side Architecture Showcase -->
+  <rect x="330" y="60" width="430" height="380" rx="12" fill="#0A1124" stroke="#1E2D4A"/>
+  <text x="360" y="100" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="bold">HandyTalk Assistive Technology</text>
+  <text x="360" y="125" fill="#00C8FF" font-family="'Inter', sans-serif" font-size="13">Built with Flutter &amp; Dart &bull; Offline Accessible</text>
+
+  <rect x="360" y="150" width="370" height="70" rx="8" fill="#101A30" stroke="#1769FF" stroke-width="1.5"/>
+  <text x="380" y="178" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="bold">Accessible Tap &amp; Speak System</text>
+  <text x="380" y="200" fill="#A5B1C8" font-family="'Inter', sans-serif" font-size="12">Designed for deaf and mute individuals to communicate fast with high-contrast cards.</text>
+
+  <rect x="360" y="235" width="370" height="70" rx="8" fill="#101A30" stroke="#1E2D4A"/>
+  <text x="380" y="263" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="bold">Cross-Platform Flutter Performance</text>
+  <text x="380" y="285" fill="#A5B1C8" font-family="'Inter', sans-serif" font-size="12">Engineered with Flutter for smooth 60fps responsiveness on Android &amp; iOS devices.</text>
+
+  <rect x="360" y="320" width="370" height="85" rx="8" fill="#101A30" stroke="#1E2D4A"/>
+  <text x="380" y="348" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="bold">Offline Resilience</text>
+  <text x="380" y="370" fill="#A5B1C8" font-family="'Inter', sans-serif" font-size="12">Local SQLite phrase storage ensures full functionality without cellular data or Wi-Fi.</text>
+</svg>
