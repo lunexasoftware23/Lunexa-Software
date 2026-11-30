@@ -35,3 +35,5 @@ npm run preview
 ## Contact
 - **Website:** Lunexa Software (Pvt) Ltd
 - **Location:** Kottawagama, Galle, Sri Lanka
+- **Email:** lunexasoftware23@gmail.com
+- **Phone / WhatsApp:** +94 76 788 1537
