@@ -19,3 +19,4 @@ Official corporate web platform for **Lunexa Software (Pvt) Ltd** — a technology
 - **Development Process:** Animated 6-step vertical cyber timeline.
 - **Tech Stack Auto-Slider:** Dual-track marquee with official logos across Frontend, Backend, DB, DevOps, and UI/UX.
 - **Projects Spotlight:** Interactive 10-project case-study explorer with architecture blueprint fallbacks.
+- **Contact & WhatsApp:** Service chip selector, reCAPTCHA v3 protection, and floating WhatsApp orb.
