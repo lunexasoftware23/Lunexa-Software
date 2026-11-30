@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="100%" stop-color="#0E172E" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)" rx="16" stroke="#1E2D4A" stroke-width="2"/>
+  
+  <rect x="20" y="20" width="760" height="40" rx="8" fill="#090F20" stroke="#1E2D4A"/>
+  <circle cx="45" cy="40" r="5" fill="#EF4444"/>
+  <circle cx="65" cy="40" r="5" fill="#F59E0B"/>
+  <circle cx="85" cy="40" r="5" fill="#10B981"/>
+  <text x="110" y="45" fill="#A5B1C8" font-family="'Space Grotesk', sans-serif" font-size="12">PHONE SHOP INVENTORY &amp; POS &bull; LARAVEL SYSTEM</text>
+
+  <!-- POS Top Bar -->
+  <rect x="30" y="80" width="460" height="60" rx="8" fill="#101A30" stroke="#1E2D4A"/>
+  <text x="50" y="115" fill="#00C8FF" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="bold">Search IMEI / Model Serial...</text>
+
+  <!-- Device Cards Grid -->
+  <rect x="30" y="155" width="220" height="150" rx="8" fill="#101A30" stroke="#1769FF" stroke-width="1.5"/>
+  <rect x="45" y="170" width="45" height="70" rx="6" fill="#090F20" stroke="#1E2D4A"/>
+  <circle cx="67" cy="230" r="3" fill="#00C8FF"/>
+  <text x="105" y="185" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13" font-weight="bold">iPhone 15 Pro</text>
+  <text x="105" y="205" fill="#A5B1C8" font-family="'Inter', sans-serif" font-size="11">Stock: 14 Units</text>
+  <text x="105" y="225" fill="#00C8FF" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="bold">$999.00</text>
+  <rect x="105" y="235" width="80" height="22" rx="4" fill="#1769FF"/>
+  <text x="120" y="250" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="10" font-weight="bold">+ ADD TO CART</text>
+
+  <rect x="270" y="155" width="220" height="150" rx="8" fill="#101A30" stroke="#1E2D4A"/>
+  <rect x="285" y="170" width="45" height="70" rx="6" fill="#090F20" stroke="#1E2D4A"/>
+  <circle cx="307" cy="230" r="3" fill="#00C8FF"/>
+  <text x="345" y="185" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13" font-weight="bold">Samsung S24</text>
+  <text x="345" y="205" fill="#A5B1C8" font-family="'Inter', sans-serif" font-size="11">Stock: 8 Units</text>
+  <text x="345" y="225" fill="#00C8FF" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="bold">$899.00</text>
+  <rect x="345" y="235" width="80" height="22" rx="4" fill="#1769FF"/>
+  <text x="360" y="250" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="10" font-weight="bold">+ ADD TO CART</text>
+
+  <rect x="30" y="320" width="460" height="155" rx="8" fill="#101A30" stroke="#1E2D4A"/>
+  <text x="50" y="350" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="bold">Warranty &amp; IMEI Validation Registry</text>
+  <text x="50" y="380" fill="#A5B1C8" font-family="'Inter', sans-serif" font-size="12">IMEI: 354892019283719 &bull; Status: Validated &bull; Warranty: 12 Months Official</text>
+  <text x="50" y="410" fill="#A5B1C8" font-family="'Inter', sans-serif" font-size="12">IMEI: 354892019283884 &bull; Status: Sold to Client #4028 &bull; Date: 2026-06-12</text>
+  <text x="50" y="440" fill="#A5B1C8" font-family="'Inter', sans-serif" font-size="12">IMEI: 354892019283901 &bull; Status: In Repair / Diagnostic &bull; Technician: Synotec Lab</text>
+
+  <!-- Right Checkout Cart -->
+  <rect x="510" y="80" width="260" height="395" rx="8" fill="#0C1428" stroke="#1E2D4A"/>
+  <text x="530" y="115" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="bold">Current Checkout</text>
+  <line x1="530" y1="135" x2="750" y2="135" stroke="#1E2D4A"/>
+  <text x="530" y="165" fill="#A5B1C8" font-family="'Inter', sans-serif" font-size="12">Customer: Retail Cashier</text>
+  <text x="530" y="195" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13">1x iPhone 15 Pro 256GB</text>
+  <text x="530" y="215" fill="#00C8FF" font-family="'Space Grotesk', sans-serif" font-size="12">$999.00</text>
+  <text x="530" y="250" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13">1x Protective Armor Case</text>
+  <text x="530" y="270" fill="#00C8FF" font-family="'Space Grotesk', sans-serif" font-size="12">$29.00</text>
+  <line x1="530" y1="310" x2="750" y2="310" stroke="#1E2D4A"/>
+  <text x="530" y="340" fill="#A5B1C8" font-family="'Inter', sans-serif" font-size="12">Total Payable</text>
+  <text x="530" y="370" fill="#00C8FF" font-family="'Space Grotesk', sans-serif" font-size="22" font-weight="bold">$1,028.00</text>
+  <rect x="530" y="400" width="220" height="45" rx="6" fill="#1769FF"/>
+  <text x="580" y="428" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13" font-weight="bold">PROCESS INVOICE</text>
+</svg>
