@@ -8,3 +8,6 @@ Official corporate web platform for **Lunexa Software (Pvt) Ltd** — a technology
 - **Smooth Scroll:** Lenis (lenis)
 - **Icons & Effects:** Lucide Icons, Canvas Confetti, Custom CyberParticles
 - **Security:** Google reCAPTCHA v3
+
+## Key Features
+- **Tech Preloader:** Orbital HUD preloader featuring the Lunexa logo and telemetry bar.
