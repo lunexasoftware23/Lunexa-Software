@@ -7,3 +7,4 @@ Official corporate web platform for **Lunexa Software (Pvt) Ltd** — a technology
 - **Styling:** Tailwind CSS
 - **Smooth Scroll:** Lenis (lenis)
 - **Icons & Effects:** Lucide Icons, Canvas Confetti, Custom CyberParticles
+- **Security:** Google reCAPTCHA v3
