@@ -12,3 +12,4 @@ Official corporate web platform for **Lunexa Software (Pvt) Ltd** — a technology
 ## Key Features
 - **Tech Preloader:** Orbital HUD preloader featuring the Lunexa logo and telemetry bar.
 - **Primary Navbar:** Floating glassmorphic navigation with scroll-progress hairline.
+- **Centered Cyber Hero:** Interactive particle network canvas, orbital rings, and key metrics.
