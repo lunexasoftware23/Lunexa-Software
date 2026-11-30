@@ -21,3 +21,9 @@ Official corporate web platform for **Lunexa Software (Pvt) Ltd** — a technology
 - **Projects Spotlight:** Interactive 10-project case-study explorer with architecture blueprint fallbacks.
 - **Contact & WhatsApp:** Service chip selector, reCAPTCHA v3 protection, and floating WhatsApp orb.
 - **Animated Footer:** Startup CTA banner, staggered columns, and social links (TikTok, YouTube, LinkedIn, GitHub).
+
+## Getting Started
+```bash
+npm install
+npm run dev
+```
