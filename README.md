@@ -17,3 +17,4 @@ Official corporate web platform for **Lunexa Software (Pvt) Ltd** — a technology
 - **Specialized Services:** Mobile, Web, Game, POS, Custom Software, and Cloud/DevOps.
 - **Why Choose Us:** Engineering advantage and QA matrix.
 - **Development Process:** Animated 6-step vertical cyber timeline.
+- **Tech Stack Auto-Slider:** Dual-track marquee with official logos across Frontend, Backend, DB, DevOps, and UI/UX.
