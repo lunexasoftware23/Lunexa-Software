@@ -27,3 +27,8 @@ Official corporate web platform for **Lunexa Software (Pvt) Ltd** — a technology
 npm install
 npm run dev
 ```
+## Production Build
+```bash
+npm run build
+npm run preview
+```
