@@ -32,3 +32,6 @@ npm run dev
 npm run build
 npm run preview
 ```
+## Contact
+- **Website:** Lunexa Software (Pvt) Ltd
+- **Location:** Kottawagama, Galle, Sri Lanka
