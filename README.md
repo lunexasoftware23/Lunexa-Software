@@ -5,3 +5,5 @@ Official corporate web platform for **Lunexa Software (Pvt) Ltd** — a technology
 ## Tech Stack
 - **Framework:** Nuxt 3 (Vue 3)
 - **Styling:** Tailwind CSS
+- **Smooth Scroll:** Lenis (lenis)
+- **Icons & Effects:** Lucide Icons, Canvas Confetti, Custom CyberParticles
